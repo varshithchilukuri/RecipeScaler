@@ -1,0 +1,210 @@
+// Nutrition values per 100g - sourced from USDA FoodData Central (public domain)
+// { calories (kcal), protein (g), carbs (g), fat (g), fiber (g) }
+export const NUTRITION_TABLE = {
+  // Flours & Grains
+  'flour': { calories: 364, protein: 10.3, carbs: 76.3, fat: 1.0, fiber: 2.7 },
+  'all-purpose flour': { calories: 364, protein: 10.3, carbs: 76.3, fat: 1.0, fiber: 2.7 },
+  'bread flour': { calories: 361, protein: 12.0, carbs: 72.5, fat: 1.7, fiber: 2.4 },
+  'whole wheat flour': { calories: 340, protein: 13.2, carbs: 72.6, fat: 2.5, fiber: 10.7 },
+  'cake flour': { calories: 362, protein: 8.0, carbs: 78.0, fat: 1.0, fiber: 1.7 },
+  'almond flour': { calories: 571, protein: 21.2, carbs: 19.7, fat: 50.6, fiber: 10.4 },
+  'coconut flour': { calories: 400, protein: 20.0, carbs: 60.0, fat: 13.3, fiber: 33.3 },
+  'cornstarch': { calories: 381, protein: 0.3, carbs: 91.3, fat: 0.1, fiber: 0.9 },
+  'cornmeal': { calories: 362, protein: 8.1, carbs: 76.9, fat: 3.6, fiber: 7.3 },
+  'oats': { calories: 389, protein: 16.9, carbs: 66.3, fat: 6.9, fiber: 10.6 },
+  'rolled oats': { calories: 389, protein: 16.9, carbs: 66.3, fat: 6.9, fiber: 10.6 },
+  'rice': { calories: 130, protein: 2.7, carbs: 28.2, fat: 0.3, fiber: 0.4 },
+  'white rice': { calories: 130, protein: 2.7, carbs: 28.2, fat: 0.3, fiber: 0.4 },
+  'brown rice': { calories: 123, protein: 2.7, carbs: 25.6, fat: 1.0, fiber: 1.6 },
+  'pasta': { calories: 131, protein: 5.0, carbs: 25.0, fat: 1.1, fiber: 1.8 },
+  'spaghetti': { calories: 131, protein: 5.0, carbs: 25.0, fat: 1.1, fiber: 1.8 },
+  'bread': { calories: 265, protein: 9.4, carbs: 49.0, fat: 3.2, fiber: 2.7 },
+  'breadcrumbs': { calories: 395, protein: 13.4, carbs: 71.3, fat: 5.3, fiber: 4.5 },
+  'tortilla': { calories: 312, protein: 8.3, carbs: 51.6, fat: 8.0, fiber: 3.6 },
+
+  // Sugars & Sweeteners
+  'sugar': { calories: 387, protein: 0, carbs: 100, fat: 0, fiber: 0 },
+  'granulated sugar': { calories: 387, protein: 0, carbs: 100, fat: 0, fiber: 0 },
+  'brown sugar': { calories: 380, protein: 0, carbs: 98.1, fat: 0, fiber: 0 },
+  'powdered sugar': { calories: 389, protein: 0, carbs: 99.8, fat: 0, fiber: 0 },
+  'honey': { calories: 304, protein: 0.3, carbs: 82.4, fat: 0, fiber: 0.2 },
+  'maple syrup': { calories: 260, protein: 0, carbs: 67.0, fat: 0.1, fiber: 0 },
+  'molasses': { calories: 290, protein: 0, carbs: 74.7, fat: 0.1, fiber: 0 },
+  'agave': { calories: 310, protein: 0, carbs: 76.0, fat: 0, fiber: 0 },
+
+  // Fats & Oils
+  'butter': { calories: 717, protein: 0.9, carbs: 0.1, fat: 81.1, fiber: 0 },
+  'unsalted butter': { calories: 717, protein: 0.9, carbs: 0.1, fat: 81.1, fiber: 0 },
+  'olive oil': { calories: 884, protein: 0, carbs: 0, fat: 100, fiber: 0 },
+  'vegetable oil': { calories: 884, protein: 0, carbs: 0, fat: 100, fiber: 0 },
+  'canola oil': { calories: 884, protein: 0, carbs: 0, fat: 100, fiber: 0 },
+  'coconut oil': { calories: 862, protein: 0, carbs: 0, fat: 100, fiber: 0 },
+  'sesame oil': { calories: 884, protein: 0, carbs: 0, fat: 100, fiber: 0 },
+  'shortening': { calories: 884, protein: 0, carbs: 0, fat: 100, fiber: 0 },
+  'mayonnaise': { calories: 680, protein: 1.0, carbs: 0.6, fat: 74.9, fiber: 0 },
+
+  // Dairy
+  'milk': { calories: 42, protein: 3.4, carbs: 5.0, fat: 1.0, fiber: 0 },
+  'whole milk': { calories: 61, protein: 3.2, carbs: 4.8, fat: 3.3, fiber: 0 },
+  'heavy cream': { calories: 340, protein: 2.1, carbs: 2.8, fat: 36.1, fiber: 0 },
+  'half and half': { calories: 130, protein: 2.6, carbs: 4.3, fat: 11.5, fiber: 0 },
+  'sour cream': { calories: 198, protein: 2.4, carbs: 4.6, fat: 19.4, fiber: 0 },
+  'cream cheese': { calories: 342, protein: 5.9, carbs: 5.5, fat: 34.2, fiber: 0 },
+  'yogurt': { calories: 59, protein: 10.2, carbs: 3.6, fat: 0.4, fiber: 0 },
+  'greek yogurt': { calories: 59, protein: 10.2, carbs: 3.6, fat: 0.4, fiber: 0 },
+  'buttermilk': { calories: 40, protein: 3.3, carbs: 4.8, fat: 0.9, fiber: 0 },
+  'evaporated milk': { calories: 134, protein: 6.8, carbs: 10.0, fat: 7.6, fiber: 0 },
+  'condensed milk': { calories: 321, protein: 7.9, carbs: 54.4, fat: 8.7, fiber: 0 },
+  'coconut milk': { calories: 230, protein: 2.3, carbs: 6.0, fat: 23.8, fiber: 0 },
+
+  // Cheese
+  'cheese': { calories: 402, protein: 25.0, carbs: 1.3, fat: 33.1, fiber: 0 },
+  'cheddar': { calories: 402, protein: 25.0, carbs: 1.3, fat: 33.1, fiber: 0 },
+  'mozzarella': { calories: 280, protein: 28.0, carbs: 3.1, fat: 17.1, fiber: 0 },
+  'parmesan': { calories: 431, protein: 38.5, carbs: 4.1, fat: 28.6, fiber: 0 },
+  'swiss': { calories: 380, protein: 27.0, carbs: 5.4, fat: 27.8, fiber: 0 },
+  'feta': { calories: 264, protein: 14.2, carbs: 4.1, fat: 21.3, fiber: 0 },
+  'ricotta': { calories: 174, protein: 11.3, carbs: 3.0, fat: 13.0, fiber: 0 },
+  'goat cheese': { calories: 364, protein: 21.6, carbs: 0.1, fat: 29.8, fiber: 0 },
+  'mascarpone': { calories: 429, protein: 4.8, carbs: 3.6, fat: 44.6, fiber: 0 },
+  'cottage cheese': { calories: 98, protein: 11.1, carbs: 3.4, fat: 4.3, fiber: 0 },
+
+  // Eggs
+  'egg': { calories: 155, protein: 12.6, carbs: 1.1, fat: 11.3, fiber: 0 },
+  'eggs': { calories: 155, protein: 12.6, carbs: 1.1, fat: 11.3, fiber: 0 },
+  'egg white': { calories: 52, protein: 10.9, carbs: 0.7, fat: 0.2, fiber: 0 },
+  'egg yolk': { calories: 322, protein: 15.9, carbs: 3.6, fat: 26.5, fiber: 0 },
+
+  // Meat
+  'chicken breast': { calories: 165, protein: 31.0, carbs: 0, fat: 3.6, fiber: 0 },
+  'chicken thigh': { calories: 209, protein: 26.0, carbs: 0, fat: 10.9, fiber: 0 },
+  'chicken': { calories: 190, protein: 28.0, carbs: 0, fat: 7.4, fiber: 0 },
+  'ground beef': { calories: 254, protein: 17.2, carbs: 0, fat: 20.0, fiber: 0 },
+  'beef': { calories: 250, protein: 26.0, carbs: 0, fat: 15.0, fiber: 0 },
+  'steak': { calories: 271, protein: 26.0, carbs: 0, fat: 18.0, fiber: 0 },
+  'pork': { calories: 242, protein: 27.3, carbs: 0, fat: 14.0, fiber: 0 },
+  'pork chop': { calories: 231, protein: 25.7, carbs: 0, fat: 13.5, fiber: 0 },
+  'bacon': { calories: 541, protein: 37.0, carbs: 1.4, fat: 42.0, fiber: 0 },
+  'ham': { calories: 145, protein: 21.0, carbs: 1.5, fat: 5.5, fiber: 0 },
+  'sausage': { calories: 301, protein: 18.0, carbs: 2.0, fat: 25.0, fiber: 0 },
+  'turkey': { calories: 189, protein: 29.0, carbs: 0, fat: 7.4, fiber: 0 },
+  'ground turkey': { calories: 170, protein: 21.0, carbs: 0, fat: 9.4, fiber: 0 },
+  'lamb': { calories: 294, protein: 25.0, carbs: 0, fat: 21.0, fiber: 0 },
+
+  // Seafood
+  'salmon': { calories: 208, protein: 20.4, carbs: 0, fat: 13.4, fiber: 0 },
+  'tuna': { calories: 132, protein: 28.2, carbs: 0, fat: 1.3, fiber: 0 },
+  'shrimp': { calories: 85, protein: 20.1, carbs: 0.2, fat: 0.5, fiber: 0 },
+  'cod': { calories: 82, protein: 17.8, carbs: 0, fat: 0.7, fiber: 0 },
+  'tilapia': { calories: 96, protein: 20.1, carbs: 0, fat: 1.7, fiber: 0 },
+
+  // Vegetables
+  'onion': { calories: 40, protein: 1.1, carbs: 9.3, fat: 0.1, fiber: 1.7 },
+  'garlic': { calories: 149, protein: 6.4, carbs: 33.1, fat: 0.5, fiber: 2.1 },
+  'tomato': { calories: 18, protein: 0.9, carbs: 3.9, fat: 0.2, fiber: 1.2 },
+  'potato': { calories: 77, protein: 2.0, carbs: 17.5, fat: 0.1, fiber: 2.2 },
+  'sweet potato': { calories: 86, protein: 1.6, carbs: 20.1, fat: 0.1, fiber: 3.0 },
+  'carrot': { calories: 41, protein: 0.9, carbs: 9.6, fat: 0.2, fiber: 2.8 },
+  'celery': { calories: 14, protein: 0.7, carbs: 3.0, fat: 0.2, fiber: 1.6 },
+  'bell pepper': { calories: 31, protein: 1.0, carbs: 6.0, fat: 0.3, fiber: 2.1 },
+  'pepper': { calories: 31, protein: 1.0, carbs: 6.0, fat: 0.3, fiber: 2.1 },
+  'mushroom': { calories: 22, protein: 3.1, carbs: 3.3, fat: 0.3, fiber: 1.0 },
+  'broccoli': { calories: 34, protein: 2.8, carbs: 6.6, fat: 0.4, fiber: 2.6 },
+  'spinach': { calories: 23, protein: 2.9, carbs: 3.6, fat: 0.4, fiber: 2.2 },
+  'kale': { calories: 49, protein: 4.3, carbs: 8.8, fat: 0.9, fiber: 3.6 },
+  'lettuce': { calories: 15, protein: 1.4, carbs: 2.9, fat: 0.2, fiber: 1.3 },
+  'cucumber': { calories: 15, protein: 0.7, carbs: 3.6, fat: 0.1, fiber: 0.5 },
+  'zucchini': { calories: 17, protein: 1.2, carbs: 3.1, fat: 0.3, fiber: 1.0 },
+  'corn': { calories: 86, protein: 3.3, carbs: 19.0, fat: 1.2, fiber: 2.7 },
+  'peas': { calories: 81, protein: 5.4, carbs: 14.5, fat: 0.4, fiber: 5.7 },
+  'green beans': { calories: 31, protein: 1.8, carbs: 7.0, fat: 0.1, fiber: 3.4 },
+  'avocado': { calories: 160, protein: 2.0, carbs: 8.5, fat: 14.7, fiber: 6.7 },
+  'cauliflower': { calories: 25, protein: 1.9, carbs: 5.0, fat: 0.3, fiber: 2.0 },
+  'cabbage': { calories: 25, protein: 1.3, carbs: 5.8, fat: 0.1, fiber: 2.5 },
+  'asparagus': { calories: 20, protein: 2.2, carbs: 3.9, fat: 0.1, fiber: 2.1 },
+  'eggplant': { calories: 25, protein: 1.0, carbs: 5.9, fat: 0.2, fiber: 3.0 },
+
+  // Fruits
+  'lemon': { calories: 29, protein: 1.1, carbs: 9.3, fat: 0.3, fiber: 2.8 },
+  'lime': { calories: 30, protein: 0.7, carbs: 10.5, fat: 0.2, fiber: 2.8 },
+  'lemon juice': { calories: 22, protein: 0.4, carbs: 6.9, fat: 0.2, fiber: 0.3 },
+  'lime juice': { calories: 25, protein: 0.4, carbs: 8.4, fat: 0.1, fiber: 0.4 },
+  'orange': { calories: 47, protein: 0.9, carbs: 11.8, fat: 0.1, fiber: 2.4 },
+  'apple': { calories: 52, protein: 0.3, carbs: 13.8, fat: 0.2, fiber: 2.4 },
+  'banana': { calories: 89, protein: 1.1, carbs: 22.8, fat: 0.3, fiber: 2.6 },
+  'strawberry': { calories: 32, protein: 0.7, carbs: 7.7, fat: 0.3, fiber: 2.0 },
+  'blueberry': { calories: 57, protein: 0.7, carbs: 14.5, fat: 0.3, fiber: 2.4 },
+
+  // Legumes
+  'black beans': { calories: 132, protein: 8.9, carbs: 23.7, fat: 0.5, fiber: 8.7 },
+  'kidney beans': { calories: 127, protein: 8.7, carbs: 22.8, fat: 0.5, fiber: 6.4 },
+  'chickpeas': { calories: 164, protein: 8.9, carbs: 27.4, fat: 2.6, fiber: 7.6 },
+  'lentils': { calories: 116, protein: 9.0, carbs: 20.1, fat: 0.4, fiber: 7.9 },
+  'beans': { calories: 127, protein: 8.7, carbs: 22.8, fat: 0.5, fiber: 6.4 },
+  'tofu': { calories: 76, protein: 8.1, carbs: 1.9, fat: 4.8, fiber: 0.3 },
+
+  // Nuts & Seeds
+  'almonds': { calories: 575, protein: 21.2, carbs: 21.7, fat: 49.4, fiber: 12.2 },
+  'walnuts': { calories: 654, protein: 15.2, carbs: 13.7, fat: 65.2, fiber: 6.7 },
+  'pecans': { calories: 691, protein: 9.2, carbs: 13.9, fat: 72.0, fiber: 9.6 },
+  'cashews': { calories: 553, protein: 18.2, carbs: 30.2, fat: 43.9, fiber: 3.3 },
+  'peanuts': { calories: 567, protein: 25.8, carbs: 16.1, fat: 49.2, fiber: 8.5 },
+  'peanut butter': { calories: 588, protein: 25.1, carbs: 20.0, fat: 50.4, fiber: 6.0 },
+  'tahini': { calories: 595, protein: 17.0, carbs: 21.2, fat: 53.8, fiber: 9.3 },
+
+  // Condiments & Sauces
+  'soy sauce': { calories: 53, protein: 8.1, carbs: 4.9, fat: 0, fiber: 0.8 },
+  'vinegar': { calories: 21, protein: 0, carbs: 0.9, fat: 0, fiber: 0 },
+  'ketchup': { calories: 112, protein: 1.7, carbs: 25.8, fat: 0.4, fiber: 0.3 },
+  'mustard': { calories: 66, protein: 4.4, carbs: 5.3, fat: 4.0, fiber: 3.3 },
+  'hot sauce': { calories: 11, protein: 0.5, carbs: 1.8, fat: 0.4, fiber: 0.2 },
+  'tomato paste': { calories: 82, protein: 4.3, carbs: 18.9, fat: 0.5, fiber: 4.1 },
+  'tomato sauce': { calories: 29, protein: 1.3, carbs: 5.4, fat: 0.2, fiber: 1.5 },
+  'salsa': { calories: 36, protein: 1.5, carbs: 7.0, fat: 0.2, fiber: 1.5 },
+
+  // Baking
+  'cocoa powder': { calories: 228, protein: 19.6, carbs: 57.9, fat: 13.7, fiber: 33.2 },
+  'chocolate': { calories: 546, protein: 5.0, carbs: 59.4, fat: 31.3, fiber: 7.0 },
+  'chocolate chips': { calories: 502, protein: 4.9, carbs: 60.5, fat: 29.0, fiber: 5.9 },
+  'vanilla extract': { calories: 288, protein: 0.1, carbs: 12.6, fat: 0.1, fiber: 0 },
+  'baking powder': { calories: 53, protein: 0, carbs: 27.7, fat: 0, fiber: 0.2 },
+  'baking soda': { calories: 0, protein: 0, carbs: 0, fat: 0, fiber: 0 },
+
+  // Spices (per 100g, typically used in small amounts)
+  'salt': { calories: 0, protein: 0, carbs: 0, fat: 0, fiber: 0 },
+  'black pepper': { calories: 251, protein: 10.4, carbs: 63.9, fat: 3.3, fiber: 25.3 },
+  'cinnamon': { calories: 247, protein: 4.0, carbs: 80.6, fat: 1.2, fiber: 53.1 },
+  'cumin': { calories: 375, protein: 17.8, carbs: 44.2, fat: 22.3, fiber: 10.5 },
+  'paprika': { calories: 282, protein: 14.1, carbs: 53.7, fat: 12.9, fiber: 34.9 },
+  'garlic powder': { calories: 331, protein: 16.6, carbs: 72.7, fat: 0.7, fiber: 9.0 },
+  'onion powder': { calories: 341, protein: 10.4, carbs: 79.1, fat: 1.0, fiber: 15.2 },
+  'oregano': { calories: 265, protein: 9.0, carbs: 68.9, fat: 4.3, fiber: 42.5 },
+  'thyme': { calories: 276, protein: 9.1, carbs: 63.9, fat: 7.4, fiber: 37.0 },
+  'chili powder': { calories: 282, protein: 12.3, carbs: 49.7, fat: 14.3, fiber: 34.8 },
+  'ginger': { calories: 80, protein: 1.8, carbs: 17.8, fat: 0.8, fiber: 2.0 },
+
+  // Broth & Stock
+  'chicken broth': { calories: 4, protein: 0.5, carbs: 0.3, fat: 0.1, fiber: 0 },
+  'beef broth': { calories: 8, protein: 1.1, carbs: 0.1, fat: 0.3, fiber: 0 },
+  'vegetable broth': { calories: 6, protein: 0.2, carbs: 1.2, fat: 0, fiber: 0 },
+  'broth': { calories: 5, protein: 0.5, carbs: 0.3, fat: 0.1, fiber: 0 },
+  'stock': { calories: 5, protein: 0.5, carbs: 0.3, fat: 0.1, fiber: 0 },
+
+  // Misc
+  'water': { calories: 0, protein: 0, carbs: 0, fat: 0, fiber: 0 },
+  'wine': { calories: 83, protein: 0.1, carbs: 2.6, fat: 0, fiber: 0 },
+  'beer': { calories: 43, protein: 0.5, carbs: 3.6, fat: 0, fiber: 0 },
+}
+
+// Weight of one "unit" for unitless items (grams)
+export const UNIT_WEIGHTS = {
+  'egg': 50, 'eggs': 50, 'large egg': 50,
+  'banana': 118, 'apple': 182, 'orange': 131,
+  'lemon': 58, 'lime': 44,
+  'garlic clove': 3, 'clove garlic': 3, 'garlic': 3,
+  'slice bread': 30, 'bread slice': 30,
+  'tortilla': 49,
+  'chicken breast': 174, 'chicken thigh': 116,
+  'sausage': 68, 'sausage link': 68,
+  'bay leaf': 0.6, 'bay leaves': 0.6,
+}
